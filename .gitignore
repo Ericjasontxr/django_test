@@ -1,0 +1,33 @@
+# 虚拟环境
+venv/
+.venv/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+
+# 日志文件
+*.log
+
+# 环境变量文件（如果不想提交敏感信息）
+.env
+
+# 数据库文件（如果使用 SQLite 等）
+*.db
+
+# 打包文件
+dist/
+build/
+*.egg-info/
+
+# PyCharm 等 IDE 配置文件
+.idea/
+.vscode/
+
+# 测试报告
+htmlcov/
+.coverage
+
+# 临时文件
+*.tmp
+*.temp
